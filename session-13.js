@@ -36,7 +36,7 @@
 // let count = 5;
 // count++; 
 // console.log(count++);
-console.log(5 > 3);
+// console.log(5 > 3);
 
 
 
